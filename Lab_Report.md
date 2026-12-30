@@ -2,10 +2,6 @@
 
 ## Introduction to Software Engineering and Computing
 
-# LAB 2 REPORT
-
-## Introduction to Software Engineering and Computing
-
 **Student Name:** Frehiwot Belay
 
 **Student ID:** [ETS0713/18]
