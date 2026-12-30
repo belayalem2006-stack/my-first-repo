@@ -2,6 +2,14 @@
 
 ## Introduction to Software Engineering and Computing
 
+**Student Name:** Frehiwot Belay
+
+**Course:** Introduction to Software Engineering and Computing
+
+**Repository:** [My GitHub Repository](https://github.com/kua-University/Belalem-my-first-repo)
+
+**Tools Used:** Visual Studio Code, Git, GitHub, Trello, and UML Diagram Tools
+
 ## 1. Introduction
 
 This lab helped me practice Git and GitHub, understand software development tools and UML diagrams, and learn Agile methodology. I completed the exercises using Visual Studio Code, GitHub, diagram tools, and Trello.
