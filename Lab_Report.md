@@ -1,6 +1,6 @@
-LAB 2 REPORT
+#LAB 2 REPORT
 
-Introduction to Software Engineering and Computing
+##Introduction to Software Engineering and Computing
 
 1. Introduction
 
