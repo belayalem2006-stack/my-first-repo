@@ -2,13 +2,28 @@
 
 ## Introduction to Software Engineering and Computing
 
+# LAB 2 REPORT
+
+## Introduction to Software Engineering and Computing
+
 **Student Name:** Frehiwot Belay
+
+**Student ID:** [ETS0713/18]
+
+**Section:** B
 
 **Course:** Introduction to Software Engineering and Computing
 
-**Repository:** [My GitHub Repository](https://github.com/kua-University/Belalem-my-first-repo)
+**Repository:** [My GitHub Repository]
+(https://github.com/kua-University/Belalem-my-first-repo)
 
 **Tools Used:** Visual Studio Code, Git, GitHub, Trello, and UML Diagram Tools
+
+---
+
+## 1. Introduction
+
+
 
 ## 1. Introduction
 
